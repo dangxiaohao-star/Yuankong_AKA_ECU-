@@ -1,0 +1,23 @@
+# 编译生成的文件夹
+build/
+bin/
+out/
+x64/
+Debug/
+Release/
+
+# 编译产生的临时文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.pdb
+*.ilk
+
+# 编辑器配置 (如果你用 VSCode 或 CLion)
+.vscode/
+.idea/
+*.user
